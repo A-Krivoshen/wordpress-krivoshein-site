@@ -226,7 +226,7 @@ a:hover .krv-ico.krv-ico--cta { transform: translateX(3px); }
   ]
 }
   </script>
-  <link rel="stylesheet" href="assets/cookie-pwa.css">
+  <link rel="stylesheet" href="assets/cookie-pwa.css?v=20261230consent">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="WordPress">
@@ -717,14 +717,10 @@ a:hover .krv-ico.krv-ico--cta { transform: translateX(3px); }
   </div>
 
   <div id="krv-cookie" class="krv-cookie" role="dialog" aria-label="Уведомление о cookies" hidden>
-    <p>
-      Мы используем cookies и обезличенную аналитику Яндекс&nbsp;Метрики для улучшения сайта.
-      Персональные данные через этот лендинг не собираем.
-      <a href="privacy.html">Политика конфиденциальности</a>
-    </p>
+    <p>Мы используем cookie и Яндекс Метрику для статистики посещений. Метрика включится, только если вы разрешите. Подробнее в <a href="privacy.html">политике обработки персональных данных</a>.</p>
     <div class="krv-cookie__actions">
       <button type="button" class="krv-cookie__btn" id="krv-cookie-ok">Понятно</button>
-      <a class="krv-cookie__link" href="privacy.html">Подробнее</a>
+      <button type="button" class="krv-cookie__link" id="krv-cookie-no">Отказаться</button>
     </div>
   </div>
 
@@ -783,26 +779,15 @@ a:hover .krv-ico.krv-ico--cta { transform: translateX(3px); }
     <a class="cta-secondary krv-eco-tg" data-krv-telegram href="https://t.me/DrSlon?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83.%0A%D0%A3%D1%81%D0%BB%D1%83%D0%B3%D0%B0%3A%20WordPress" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
   </div>
 
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=110135020', 'ym');
-    ym(110135020, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/110135020" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
+
   <!-- KRV AI Assistant -->
   <script src="https://support.krivoshein.site/widget/krv-assistant.js?v=20261111r" defer data-api="https://support.krivoshein.site/api/v1" data-side="right"></script>
 
-<script src="assets/cookie-pwa.js" defer></script>
+<script src="assets/cookie-pwa.js?v=20261230consent" defer></script>
   <script src="assets/premium.js" defer></script>
   <script>window.__KRV_METRIKA_ID=110135020;</script>
 <script src="assets/krv-lift.js?v=20261114brief" defer></script>
-  <script src="assets/theme-i18n.js?v=20261230polish" defer></script>
+  <script src="assets/theme-i18n.js?v=20261230consent" defer></script>
   <script id="krv-matrix-gate">
   (function(){
     try {
